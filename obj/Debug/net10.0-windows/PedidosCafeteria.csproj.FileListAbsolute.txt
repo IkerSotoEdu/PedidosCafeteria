@@ -1,0 +1,14 @@
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\bin\Debug\net10.0-windows\PedidosCafeteria.exe
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\bin\Debug\net10.0-windows\PedidosCafeteria.deps.json
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\bin\Debug\net10.0-windows\PedidosCafeteria.runtimeconfig.json
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\bin\Debug\net10.0-windows\PedidosCafeteria.dll
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\bin\Debug\net10.0-windows\PedidosCafeteria.pdb
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\obj\Debug\net10.0-windows\PedidosCafeteria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\obj\Debug\net10.0-windows\PedidosCafeteria.AssemblyInfoInputs.cache
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\obj\Debug\net10.0-windows\PedidosCafeteria.AssemblyInfo.cs
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\obj\Debug\net10.0-windows\PedidosCafeteria.csproj.CoreCompileInputs.cache
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\obj\Debug\net10.0-windows\PedidosCafeteria.dll
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\obj\Debug\net10.0-windows\refint\PedidosCafeteria.dll
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\obj\Debug\net10.0-windows\PedidosCafeteria.pdb
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\obj\Debug\net10.0-windows\PedidosCafeteria.genruntimeconfig.cache
+C:\Users\korao\OneDrive\Documentos\GitHub\.net UAZ\PedidosCafeteria\obj\Debug\net10.0-windows\ref\PedidosCafeteria.dll
